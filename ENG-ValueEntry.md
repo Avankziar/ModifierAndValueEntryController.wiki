@@ -2,7 +2,7 @@
 A ValueEntry is simply an entry of a value under a keyword. This entry is saved as a truth value (true/false), as a floating point number (10.00) or of course as text (one or more words and characters).
 
 # How to register a ValueEntry
-To register/create a ValueEntry, just use the [Interface ValueEntry](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/valueentry/ValueEntry .java) in the IFH connection.
+To register/create a ValueEntry, just use the [Interface ValueEntry](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/valueentry/ValueEntry.java) in the IFH connection.
 There is the method:
 ```
 public boolean register(String internName, String displayName, String...explanation)
@@ -80,4 +80,5 @@ To get a condition from a command, there is the supplied command from CCS. This 
 <internal reason> defines in one word why the player received the ValueEntry.
    Note that this reason is for everything internal. For example, if you want to delete this ValueEntry again.
 
-<Reason...> defines why the player chose this ValueEn
+<Reason...> defines why the player received this ValueEntry. 
+  This text of several words is the reason presented later. Can also contain colors.
