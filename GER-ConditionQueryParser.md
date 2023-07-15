@@ -93,9 +93,15 @@ Methode 2 händelt dann die eigentliche Komplexe Abfrage. Anders zu der SimpleCo
 # ConditionVariable
 Als Variabeln für ConditionQueryParse gibt es 3 Möglichkeiten:
 
-PlaceholderAPI, für diese muss die eigentliche Variabel mit einem % anfangen und aufhören.
+PlaceholderAPI, für diese muss die eigentliche Variabel mit einem % anfangen und aufhören.<br>
+Bspw. wäre sowas wie %btm_home_amount% was als Zahl aufgelöst werden würde, wieviele Homes der Spieler im BTM Plugin hätte.
 
-Condition als Enträge durch das Condition Interface. Diese können heißen wie sie wollen, jedoch gibt es auch reservierte Begriffe, die nicht gehen. Somit wäre es anzuraten die Condition immer "deinpluginname-derEigentlicheBegriff" zu schreiben.
+Modifier können genutzt werden um eine angegeben Zahl mit einem angegebenen Modifier zu verrechnen.<br>
+```Bspw. mod=<angegebene Zahl>=<angegbener Modifier>```<br>
+Modifier immer als "deinpluginname-derEigentlicheBegriff" schreiben
+
+Sollte man nur "deinpluginname-derEigentlicheBegriff" schreiben und nicht die unteren Begriffe nutzen, so wird ein ValueEntry angenommen.<br>
+Man muss sich aber bewusst sein, dass ValueEntry als Boolean, Nummer oder Text daherkommen. Deswegen Achtung bei den Vergleichen.
 
 Die reservierten Variabeln. Die meisten Variabeln sind genau das, was sie aussagen. Nachzulesen fast alle [hier](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html). Diese sind bei der Beschreibung leer.
 |Variabelname|Beschreibung|
