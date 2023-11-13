@@ -91,7 +91,7 @@ Diese Zeile hier, handhabt, dass die Abfrage als Event mit dem Pluginnamen "here
 Methode 2 händelt dann die eigentliche Komplexe Abfrage. Anders zu der SimpleConditionQuery handhabt es seine Variabeln als HashMap mit Key und Value als String. Das bedeutet, dass hier auch externe Variabeln verarbeitet werden können. Mehr dazu weiter unten.
 
 # ConditionVariable
-Als Variabeln für ConditionQueryParse gibt es 3 Möglichkeiten:
+Als Variabeln für ConditionQueryParse gibt es 5 Möglichkeiten:
 
 PlaceholderAPI, für diese muss die eigentliche Variabel mit einem % anfangen und aufhören.<br>
 Bspw. wäre sowas wie %btm_home_amount% was als Zahl aufgelöst werden würde, wieviele Homes der Spieler im BTM Plugin hätte.<br>
