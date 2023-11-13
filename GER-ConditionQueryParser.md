@@ -94,14 +94,21 @@ Methode 2 händelt dann die eigentliche Komplexe Abfrage. Anders zu der SimpleCo
 Als Variabeln für ConditionQueryParse gibt es 3 Möglichkeiten:
 
 PlaceholderAPI, für diese muss die eigentliche Variabel mit einem % anfangen und aufhören.<br>
-Bspw. wäre sowas wie %btm_home_amount% was als Zahl aufgelöst werden würde, wieviele Homes der Spieler im BTM Plugin hätte.
+Bspw. wäre sowas wie %btm_home_amount% was als Zahl aufgelöst werden würde, wieviele Homes der Spieler im BTM Plugin hätte.<br>
+Beispiel:```a:var1=%btm_home_amount%:>:5```<br>
+Hier im Beispiel würde man den PlaceHolder von BTM nehmen, welches eine Zahl ist und sie vergleichen gegen den zweiten Term, welches eine angegebene Zahl ist. Hier würde man abfragen ob die Anzahl der Homes des Spieler größer als 5 wären.
+
+Simple Mathematische Formeln, können genutzt werden um bei bestimmten dingen zu helfen. Bspw. ist der PlaceHolder von AfkRecord %raw_user_total_alltime% eine Zahl, welche in Millisekunden angegeben wird. Dies ist natürlich blöd, wenn man in Stunden oder Tage vergleichen möchte.<br>
+Hier wäre nun der 2. Teil des Vergleichs als MatheFormel angegebn um in genau 5 Tage in Millisekunden darzustellen.
+Beispiel:```a:var1=%raw_user_total_alltime%:>:var1=math=1000*60*60*24*5```<br>
 
 Modifier können genutzt werden um eine angegeben Zahl mit einem angegebenen Modifier zu verrechnen.<br>
-```Bspw. mod=<angegebene Zahl>=<angegbener Modifier>```<br>
-Modifier immer als "deinpluginname-derEigentlicheBegriff" schreiben
+Beispiel: ```a:var1=mod=<angegebene Zahl>=<angegbener Modifier>```<br>
+Modifier immer als "deinpluginname-derEigentlicheBegriff" schreiben.
 
 Sollte man nur "deinpluginname-derEigentlicheBegriff" schreiben und nicht die unteren Begriffe nutzen, so wird ein ValueEntry angenommen.<br>
-Man muss sich aber bewusst sein, dass ValueEntry als Boolean, Nummer oder Text daherkommen. Deswegen Achtung bei den Vergleichen.
+Man muss sich aber bewusst sein, dass ValueEntry als Boolean, Nummer oder Text daherkommen. Deswegen Achtung bei den Vergleichen.<br>
+Beispiel:```a:var1=<Hier der ValueEntry>:==:<Teil 2 des Vergleiches>```
 
 Die reservierten Variabeln. Die meisten Variabeln sind genau das, was sie aussagen. Nachzulesen fast alle [hier](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html). Diese sind bei der Beschreibung leer.
 |Variabelname|Beschreibung|
