@@ -62,7 +62,7 @@ Eine Config basierende Abfrage könnte so aussehen(Muss NICHT in dieser Reihenfo
 ConditionQuery:
 - if:(a && b || c):abc_def.ddd
 - elseif:(a && b && c) || d:abc_def.eee
-- else:(d || e) && f):abc_def.fff
+- else:abc_def.fff
 - output:abc_def.ddd:cmd:/warp p
 - output:abc_def.eee:spigotcmd:/warp p
 - output:abc_def.fff:cmd:/give %player% 1 Stone
